@@ -118,6 +118,10 @@ jobs:
           path: out
           pattern: '{windows,android}'
           merge-multiple: true
+      - name: Add fixed-name copies for direct download links
+        run: |
+          cp out/Edgebook-Setup-*.exe out/Edgebook-Setup.exe
+          cp out/Edgebook-*.apk out/Edgebook.apk
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v2.0.${{ github.run_number }}
