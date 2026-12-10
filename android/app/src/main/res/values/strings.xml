@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Edgebook</string>
+    <string name="title_activity_main">Edgebook</string>
+    <string name="package_name">com.majo.edgebook</string>
+    <string name="custom_url_scheme">com.majo.edgebook</string>
+</resources>

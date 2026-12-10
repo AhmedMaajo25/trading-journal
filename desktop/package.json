@@ -1,0 +1,26 @@
+{
+  "name": "edgebook-desktop",
+  "productName": "Edgebook",
+  "version": "1.0.0",
+  "description": "Private trading journal",
+  "author": "Majo",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis portable --publish never"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.majo.edgebook",
+    "productName": "Edgebook",
+    "files": ["main.js", "web/**/*", "build/icon.png"],
+    "directories": { "output": "dist", "buildResources": "build" },
+    "win": { "icon": "build/icon.png", "artifactName": "Edgebook-${version}-${arch}-${target}.${ext}" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true, "shortcutName": "Edgebook", "artifactName": "Edgebook-Setup-${version}.${ext}" },
+    "portable": { "artifactName": "Edgebook-Portable-${version}.${ext}" }
+  }
+}
