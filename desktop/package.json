@@ -1,7 +1,7 @@
 {
   "name": "edgebook-desktop",
   "productName": "Edgebook",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Private trading journal",
   "author": "Majo",
   "main": "main.js",

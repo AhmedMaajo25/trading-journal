@@ -45,7 +45,7 @@ jobs:
         working-directory: desktop
         shell: bash
         run: |
-          npm version 1.0.${{ github.run_number }} --no-git-tag-version --allow-same-version
+          npm version 2.0.${{ github.run_number }} --no-git-tag-version --allow-same-version
           npm ci
           npm run dist:win
         env:
@@ -87,15 +87,15 @@ jobs:
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
           APP_VERSION_CODE: ${{ github.run_number }}
-          APP_VERSION_NAME: 1.0.${{ github.run_number }}
+          APP_VERSION_NAME: 2.0.${{ github.run_number }}
         run: |
           chmod +x gradlew
           if [ -n "$ANDROID_KEYSTORE_PATH" ]; then
             ./gradlew assembleRelease --no-daemon
-            cp app/build/outputs/apk/release/app-release.apk ../Edgebook-1.0.${{ github.run_number }}.apk
+            cp app/build/outputs/apk/release/app-release.apk ../Edgebook-2.0.${{ github.run_number }}.apk
           else
             ./gradlew assembleDebug --no-daemon
-            cp app/build/outputs/apk/debug/app-debug.apk ../Edgebook-1.0.${{ github.run_number }}-debug.apk
+            cp app/build/outputs/apk/debug/app-debug.apk ../Edgebook-2.0.${{ github.run_number }}-debug.apk
           fi
       - uses: actions/upload-artifact@v4
         with:
@@ -114,8 +114,8 @@ jobs:
           merge-multiple: true
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: Edgebook 1.0.${{ github.run_number }}
+          tag_name: v2.0.${{ github.run_number }}
+          name: Edgebook 2.0.${{ github.run_number }}
           make_latest: true
           body: |
             **Windows:** download `Edgebook-Setup-…exe` and run it. Windows SmartScreen may warn because the app isn't code-signed: click "More info", then "Run anyway". `Edgebook-Portable-…exe` runs without installing.

@@ -1,5 +1,5 @@
 // Offline cache for the installed web app. Bump VERSION when files change.
-const VERSION = 'edgebook-v1';
+const VERSION = 'edgebook-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png',
   'fonts/inter-latin-500-normal.woff2', 'fonts/inter-latin-600-normal.woff2', 'fonts/inter-latin-700-normal.woff2', 'fonts/inter-latin-800-normal.woff2',
   'fonts/fraunces-latin-600-normal.woff2', 'fonts/fraunces-latin-700-normal.woff2', 'fonts/fraunces-latin-800-normal.woff2'];

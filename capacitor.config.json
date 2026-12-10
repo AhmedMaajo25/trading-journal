@@ -2,5 +2,5 @@
   "appId": "com.majo.edgebook",
   "appName": "Edgebook",
   "webDir": "web",
-  "android": { "backgroundColor": "#0f3b2e" }
+  "android": { "backgroundColor": "#0a0e0d" }
 }
