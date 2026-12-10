@@ -8,7 +8,7 @@ if (!app.requestSingleInstanceLock()) app.quit();
 function createWindow() {
   const win = new BrowserWindow({
     width: 1280, height: 860, minWidth: 380, minHeight: 600,
-    backgroundColor: '#0d0c0b', title: 'Trading Journal',
+    backgroundColor: '#04110c', title: 'Trading Journal',
     icon: path.join(__dirname, 'build', 'icon.png'),
     autoHideMenuBar: true,
     webPreferences: { contextIsolation: true, sandbox: true, spellcheck: true }

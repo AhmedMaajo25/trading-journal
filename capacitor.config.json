@@ -2,5 +2,5 @@
   "appId": "com.majo.edgebook",
   "appName": "Trading Journal",
   "webDir": "web",
-  "android": { "backgroundColor": "#0d0c0b" }
+  "android": { "backgroundColor": "#04110c" }
 }
