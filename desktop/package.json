@@ -1,7 +1,7 @@
 {
   "name": "edgebook-desktop",
-  "productName": "Edgebook",
-  "version": "2.0.0",
+  "productName": "Trading Journal",
+  "version": "2.3.0",
   "description": "Private trading journal",
   "author": "Majo",
   "main": "main.js",
@@ -16,11 +16,11 @@
   },
   "build": {
     "appId": "com.majo.edgebook",
-    "productName": "Edgebook",
+    "productName": "Trading Journal",
     "files": ["main.js", "web/**/*", "build/icon.png"],
     "directories": { "output": "dist", "buildResources": "build" },
     "win": { "icon": "build/icon.png", "artifactName": "Edgebook-${version}-${arch}-${target}.${ext}" },
-    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true, "shortcutName": "Edgebook", "artifactName": "Edgebook-Setup-${version}.${ext}" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true, "shortcutName": "Trading Journal", "artifactName": "Edgebook-Setup-${version}.${ext}" },
     "portable": { "artifactName": "Edgebook-Portable-${version}.${ext}" }
   }
 }

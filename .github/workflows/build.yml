@@ -122,13 +122,15 @@ jobs:
         run: |
           cp out/Edgebook-Setup-*.exe out/Edgebook-Setup.exe
           cp out/Edgebook-*.apk out/Edgebook.apk
+          cp out/Edgebook-Setup.exe out/TradingJournal-Setup.exe
+          cp out/Edgebook.apk out/TradingJournal.apk
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v2.0.${{ github.run_number }}
-          name: Edgebook 2.0.${{ github.run_number }}
+          name: Trading Journal 2.3.${{ github.run_number }}
           make_latest: true
           body: |
-            **Windows:** download `Edgebook-Setup-…exe` and run it. Windows SmartScreen may warn because the app isn't code-signed: click "More info", then "Run anyway". `Edgebook-Portable-…exe` runs without installing.
+            **Windows:** download `TradingJournal-Setup.exe` and run it. Windows SmartScreen may warn because the app isn't code-signed: click "More info", then "Run anyway". `Edgebook-Portable-…exe` runs without installing.
             **Android:** download the `.apk` on your phone, open it, and allow "Install unknown apps" for your browser when asked.
             **iPhone:** open the web app link in Safari, tap Share, then "Add to Home Screen".
           files: out/*

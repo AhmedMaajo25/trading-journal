@@ -1,12 +1,14 @@
 const { app, BrowserWindow, shell, Menu } = require('electron');
 const path = require('path');
 
+// Keep the data folder from when the app was called Edgebook, so saved trades stay after the rename.
+app.setPath('userData', path.join(app.getPath('appData'), 'Edgebook'));
 if (!app.requestSingleInstanceLock()) app.quit();
 
 function createWindow() {
   const win = new BrowserWindow({
     width: 1280, height: 860, minWidth: 380, minHeight: 600,
-    backgroundColor: '#0b0b0c', title: 'Edgebook',
+    backgroundColor: '#0d0c0b', title: 'Trading Journal',
     icon: path.join(__dirname, 'build', 'icon.png'),
     autoHideMenuBar: true,
     webPreferences: { contextIsolation: true, sandbox: true, spellcheck: true }

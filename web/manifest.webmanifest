@@ -1,14 +1,14 @@
 {
-  "name": "Edgebook trading journal",
-  "short_name": "Edgebook",
+  "name": "Trading Journal",
+  "short_name": "Trading Journal",
   "description": "Private trading journal for forex and gold: Live, Backtest and Practice books, stats, calendar, goals, checklist, lessons and mindset.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0b0b0c",
-  "theme_color": "#0b0b0c",
+  "background_color": "#0d0c0b",
+  "theme_color": "#0d0c0b",
   "categories": ["finance", "productivity"],
   "icons": [
     {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
