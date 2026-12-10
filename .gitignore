@@ -7,3 +7,4 @@ desktop/web/
 android/app/build/
 android/.gradle/
 android/build/
+!android/app/debug.keystore
